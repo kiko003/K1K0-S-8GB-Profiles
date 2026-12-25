@@ -17,7 +17,7 @@ for GTA V / GTA Online on Windows. This preset targets the **Xbox Series S** con
 
 ## Requirements
 
-- [LMB / Larp More Better Launcher](https://github.com/CYBERLEEK) **v0.8.1** installed.
+- [LMB / Larp More Better Launcher](https://github.com/larp-more-better/larp-more-better) **v0.8.1** installed.
 - A Windows PC running the modded GTA V build (`GTA6.Xbox.v1.0.2.1-CYBERLEEK`).
 - An **NVIDIA** GPU — the preset uses DLSS + Reflex. If you're on AMD/Intel, lower
   `upscaler` and `latency_mode` in the preset before importing.
