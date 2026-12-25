@@ -11,7 +11,7 @@ for GTA V / GTA Online on Windows. This preset targets the **Xbox Series S** con
 | File | What it is |
 | --- | --- |
 | [`lmb-preset-K1K0.toml`](lmb-preset-K1K0.toml) | The LMB preset — display, graphics, controls and UI settings in one file. |
-| [`1.png`](1.png) | Screenshot — the LMB Launcher **Home** tab. |
+| [`launcher.png`](launcher.png) | Screenshot — the LMB Launcher **Home** tab. |
 | [`tools.png`](tools.png) | Screenshot — the **Tools** tab (where presets are imported). |
 | [`import.png`](import.png) | Screenshot — the **Import preset…** button, highlighted. |
 
@@ -37,7 +37,7 @@ for GTA V / GTA Online on Windows. This preset targets the **Xbox Series S** con
 
    You can verify it on the Home tab — the active preset should read **Custom**.
 
-   <img src="1.png" alt="The Home tab showing the loaded Custom preset" width="720">
+   <img src="launcher.png" alt="The Home tab showing the loaded Custom preset" width="720">
 
 ## What the preset configures
 
