@@ -74,19 +74,11 @@ files dropped into the `profiles` folder of its install directory.
 
 > Shown with the `GTA6.Xbox.v1.0.2.1-CYBERLEEK` game build.
 
-### What's in the folder
-
-| File | What it is |
-| --- | --- |
-| [`K1K0 8GBS.ini`](fidelity-hustler/K1K0%208GBS.ini) | The preset — drop this file into the launcher's `profiles` folder. |
-| [`fidelity-launcher.png`](fidelity-hustler/fidelity-launcher.png) | Screenshot — the launcher's **Play** page. |
-| [`profiles-folder.png`](fidelity-hustler/profiles-folder.png) | Screenshot — the `profiles` folder in the launcher root. |
-| [`paste-preset-into-profiles.png`](fidelity-hustler/paste-preset-into-profiles.png) | Screenshot — the preset in place in `profiles`. |
-| [`apply-preset.png`](fidelity-hustler/apply-preset.png) | Screenshot — the **Presets** page, ready to apply `K1K0 8GBS`. |
-
 ### Requirements
 
-- **Fidelity-Enhance** (`Fidelity-Hustler5`) installed.
+- **Fidelity-Enhance** (`Fidelity-Hustler5`) installed:
+  - **Hustler** (CoinToss) — [hustler-by-cointoss v1.0.0](https://github.com/codyrainy1/hustler-by-cointoss/releases/tag/v1.0.0)
+  - **Fidelity-Hustler** (808squigg) — [Fidelity releases](https://git.gtahub.st/808squigg/Fidelity/releases)
 - A Windows PC running the modded GTA V build (`GTA6.Xbox.v1.0.2.1-CYBERLEEK`).
 - An **8 GB** GPU — the preset's stream budget is sized for that.
 
