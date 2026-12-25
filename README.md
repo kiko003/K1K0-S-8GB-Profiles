@@ -82,6 +82,7 @@ files dropped into the `profiles` folder of its install directory.
 | [`fidelity-launcher.png`](fidelity-hustler/fidelity-launcher.png) | Screenshot — the launcher's **Play** page. |
 | [`profiles-folder.png`](fidelity-hustler/profiles-folder.png) | Screenshot — the `profiles` folder in the launcher root. |
 | [`paste-preset-into-profiles.png`](fidelity-hustler/paste-preset-into-profiles.png) | Screenshot — the preset in place in `profiles`. |
+| [`apply-preset.png`](fidelity-hustler/apply-preset.png) | Screenshot — the **Presets** page, ready to apply `K1K0 8GBS`. |
 
 ### Requirements
 
@@ -104,7 +105,12 @@ files dropped into the `profiles` folder of its install directory.
 
    <img src="fidelity-hustler/paste-preset-into-profiles.png" alt="The preset in place in the profiles folder" width="720">
 
-4. Start the game — the **K1K0 8GBS** preset loads from `profiles`.
+4. In the launcher, open the **Presets** page and click **Apply** next to `K1K0 8GBS`
+   (under *Your presets*) so the profile actually takes effect.
+
+   <img src="fidelity-hustler/apply-preset.png" alt="The Presets page with K1K0 8GBS marked in use and the Apply button" width="720">
+
+5. Start the game — the **K1K0 8GBS** preset loads from `profiles`.
 
 ### What the preset configures
 
